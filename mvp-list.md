@@ -1,6 +1,6 @@
 # MVP List
 
-Full Stack, an OpenTable clone, is an online reservation services where Users can make reservations, leave ratings/reviews, add favorite Restaurants to a list and create/search restaurants.
+Full Stack, an OpenTable clone, is an online reservation services where users can make reservations, leave ratings/reviews, add favorite restaurants to a list and create/search restaurants.
 
 ***
 
