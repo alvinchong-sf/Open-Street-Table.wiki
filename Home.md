@@ -1,4 +1,4 @@
 
-Home
+**Welcome to the Full-Stack wiki!**
+# Full-Stack Design Document
 
-Welcome to the full-stack wiki!
