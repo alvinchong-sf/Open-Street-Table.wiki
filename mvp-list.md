@@ -1,15 +1,19 @@
-MVP List
+# MVP List
 
-1. Hosting on Heroku 
+Full Stack, an OpenTable clone, is an online reservation services where Users can make reservations, leave ratings/reviews, add favorite Restaurants to a list and create/search restaurants.
 
-2. User Authentication 
+1. User Authentication 
 
-3. Production README
 
-4. Create and search restaurants
+2. Ratings/reviews
 
-5. Reservations
+3. Favorites
 
-6. Ratings/reviews
+4. Reservations
 
-7. Favorites
+5. Create and search restaurants
+
+6. Production README
+
+7. Hosting on Heroku 
+
