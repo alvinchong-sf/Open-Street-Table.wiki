@@ -8,8 +8,8 @@ MVP List
 
 4. Create and search restaurants
 
-5.Reservations
+5. Reservations
 
-6.Ratings/reviews
+6. Ratings/reviews
 
-7.Favorites
+7. Favorites
