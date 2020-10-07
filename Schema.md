@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | Column Names  | Data Types    | Details  |
 | ------------- |:-------------:| -----:|
@@ -13,7 +13,7 @@
    * index on email, unique: true
    * index on session_token, unique: true
 
-## `Restaurant`
+## `restaurants`
 
 | Column Names        | Data Types         | Details  |
 | ------------- |:-------------:| -----:|
@@ -26,7 +26,7 @@
    * index on reviewer_id
    * `reviewer_id` references `user`
 
-## `Reviews`
+## `reviews`
 
 | Column Names       | Data Types  | Details  |
 | ------------- |:-------------:| -----:|
@@ -40,7 +40,7 @@
    * `user_id` references `user`
    * `restaurant_id` references `restaurant`
 
-## `Reservations`
+## `reservations`
 | Column Names       | Data Types  | Details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
