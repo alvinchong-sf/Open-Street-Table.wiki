@@ -19,8 +19,8 @@ Full Stack, an OpenTable clone, is an online reservation services where users ca
 5. ### Create and search restaurants(2days)
    * Signed in Users are allow to create, delete and search restaurants
    * Non Signed in Users are only allow to search restaurants. 
-6. ### Production README(1 day)
+6. ### Production README(0.5 day)
    * read me
-7. ### Hosting on Heroku(1 day)
+7. ### Hosting on Heroku(0.5 day)
 
 ***
