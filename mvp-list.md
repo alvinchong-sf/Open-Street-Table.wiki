@@ -12,7 +12,7 @@ Full Stack, an OpenTable clone, is an online reservation services where users ca
    * Signed in Users are allow to create, delete and search restaurants
    * Non Signed in Users are only allow to search restaurants. 
 ### 3. Ratings/reviews(2days)
-   * Signed in Users can rate, post, edit and read reviews on any restaurants. 
+   * Signed in Users can create, read, update, destroy their own reviews on any restaurants. 
    * Non signed in Users are only allow to read ratings and reviews. 
 ### 4. Favorites(2days)
    * Signed in Users can add/remove restaurants to their favorite list.
