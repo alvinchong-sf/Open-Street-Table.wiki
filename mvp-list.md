@@ -8,16 +8,19 @@ Full Stack, an OpenTable clone, is an online reservation services where users ca
 ### 1. User Authentication(2days)
    * Token base authentication for verification 
 ### 2. Create and search restaurants(2days)
+   * Users can Sign Up, Sign in and Sign Out
    * Signed in Users are allow to create, delete and search restaurants
    * Non Signed in Users are only allow to search restaurants. 
 ### 3. Ratings/reviews(2days)
    * Signed in Users can rate, post, edit and read reviews on any restaurants. 
    * Non signed in Users are only allow to read ratings and reviews. 
 ### 4. Favorites(2days)
-   * Signed in Users can add/remove restaurants to their favorite list and view the list. 
+   * Signed in Users can add/remove restaurants to their favorite list.
+   * Signed in Users can view their favorite list. 
    * Non signed in Users have no access to this feature
 ### 5. Reservations(2days)
-   * Both Signed in and Non-signed in users are allowed to make/cancel reservations
+   * Signed in users are allowed to make/cancel reservations
+   * Require Signed in when making reservations
 ### 6. Production README(0.5 day)
    * read me
 ### 7. Hosting on Heroku(0.5 day)
