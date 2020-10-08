@@ -6,11 +6,13 @@
         id: 1,
         username: "Kebab",
         email: "kebab@skewers.com",
+        photoUrl: "/assets/images/photos/fsdafsdfsadfasdfsdf.svg"
       },
       2: {
         id: 2,
         username: "Curry",
         email: "spicy30@curry.com",
+        photoUrl: "/assests/images/photos/riwqoprsdhfsiadhgfiasdfad.svg"
       },
     },
     restaurants: {
@@ -24,7 +26,8 @@
         cuisine: "American Traditional",
         dressCode: "Casual",
         crossStreet: "Jefferson/16th st",
-        reviewerId: 1
+        reviewerId: 1,
+        imageUrl: "/assets/images/snaps/fjdporqiehnpodav.svg"
       },
       4: {
         id: 4,
@@ -36,7 +39,8 @@
         cuisine: "Barbecue",
         dressCode: "Casual",
         crossStreet: "2nd Avenue/Main st "
-        reviewerId: 2
+        reviewerId: 2, 
+        imageUrl: "/assets/imgaes/snaps/fhjsadhfuiwefb.svg"
       }
     },
     reviews: {
