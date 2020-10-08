@@ -79,4 +79,4 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-   * `restaurant_id`. references `restaurant`
+   * `restaurant_id` references `restaurant`
