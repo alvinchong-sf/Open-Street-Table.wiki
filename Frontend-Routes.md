@@ -1,2 +1,12 @@
 * `/`
-   * `Splash`
+   * `.`
+* `/login`
+   * `sessionForm`
+* `/signUp`
+   * `sessionForm`
+* `/restaurant/:id`
+   * `restaurantIndex`
+* `/reservation/new`
+   * `reservationForm`
+* `/reviews/new`
+   * `reviewForm`
