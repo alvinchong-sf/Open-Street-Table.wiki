@@ -22,7 +22,6 @@ Full Stack, an OpenTable clone, is an online reservation services where users ca
    * Signed in users are allowed to make/cancel reservations
    * Require Signed in when making reservations
 ### 6. Production README(0.5 day)
-   * Read me
 ### 7. Hosting on Heroku(0.5 day)
 
 ***
