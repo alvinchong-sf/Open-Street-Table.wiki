@@ -6,9 +6,10 @@ Full Stack, an OpenTable clone, is an online reservation services where users ca
 
 
 ### 1. User Authentication(2days)
-   * Token base authentication for verification 
-### 2. Create and search restaurants(2days)
    * Users can Sign Up, Sign in and Sign Out
+   * Users can use a demo login to try the site
+   * Users can't use certain features without logging in(making reservation & rating restaurants)
+### 2. Create and search restaurants(2days)
    * Signed in Users are allow to create, delete and search restaurants
    * Non Signed in Users are only allow to search restaurants. 
 ### 3. Ratings/reviews(2days)
