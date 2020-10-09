@@ -93,6 +93,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"]
+    signup: ["Username already taken", "Password must be at least 6 characters"],
   },
   session: { currentUserId: 2 }
 }
