@@ -27,6 +27,7 @@
 | `cuisine` | string      |    not null |
 | `dress_code` | string      |    not null |
 | `cross_street` | string      |    not null |
+| `city_id` | integer      |    not null, indexed, foreign key |
 | `reviewer_id` | integer      |    not null, indexed, foreign key |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
@@ -34,6 +35,7 @@
 
    * index on `reviewer_id`
    * `reviewer_id` references `users`
+   * `city_id` references `cities`
 
 ## `reviews`
 
@@ -74,9 +76,6 @@
 | column_names       | data_types  | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
-| `city_name` | string      |    not null |
-| `restaurant_id` | integer      |    not null, indexed, foreign key |
+| `name` | string      |    not null |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
-
-   * `restaurant_id` references `restaurants`
