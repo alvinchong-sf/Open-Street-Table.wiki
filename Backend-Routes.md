@@ -20,8 +20,8 @@
    * `POST api/restaurants/restaurant_id/reviews` - create new review 
    * `DELETE api/restaurants/restaurant_id/reviews` - delete review 
 ### `reservations`
-   * `POST api/reservations` - make new reservation
-   * `PATCH api/reservations/:id ` - edit reservation
-   * `DELETE api/reservations/:id` - cancel reservation
+   * `POST api/restaurants/:id/reservation` - make new reservation
+   * `PATCH api/restaurants/:id/reservations/:id ` - edit reservation
+   * `DELETE api/restaurants/:id/reservations/:id` - cancel reservation
 ### `cities`
    * `GET api/cities` - list all restaurant from a filter city 
