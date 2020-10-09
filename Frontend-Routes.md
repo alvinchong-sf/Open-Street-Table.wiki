@@ -4,9 +4,16 @@
    * `sessionForm`
 * `/signUp`
    * `sessionForm`
-* `/restaurant/:id`
+* `/restaurant`
    * `restaurantIndex`
-* `/reservation/new`
-   * `reservationForm`
-* `/reviews/new`
+      * `restaurantIndexItem`
+* `/restaurant/:id`
+   * `restaurantShow`
+   * `favoriteComponent`
+* `restaurant/:id/reviews`
+   * `reviewIndex`
    * `reviewForm`
+* `/reservation/create/new`
+   * `reservationForm
+* `/search`
+   * `searchIndex`
