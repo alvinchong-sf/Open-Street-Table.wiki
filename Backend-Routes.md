@@ -24,4 +24,4 @@
    * `PATCH api/restaurants/:id/reservations/:id ` - edit reservation
    * `DELETE api/restaurants/:id/reservations/:id` - cancel reservation
 ### `cities`
-   * `GET api/cities` - list all restaurant from a filter city 
+   * `GET api/city_name` - list all restaurant from a filter city 
