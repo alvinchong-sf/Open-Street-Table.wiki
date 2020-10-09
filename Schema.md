@@ -33,7 +33,7 @@
 
 
    * index on `reviewer_id`
-   * `reviewer_id` references `user`
+   * `reviewer_id` references `users`
 
 ## `reviews`
 
@@ -48,8 +48,8 @@
 | `updated_at` | datetime      |    not null |
 
 
-   * `user_id` references `user`
-   * `restaurant_id` references `restaurant`
+   * `user_id` references `users`
+   * `restaurant_id` references `restaurants`
    *  indexed on `user_id`
    *  indexed on `restaurant_id`
 
@@ -65,8 +65,8 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-   * `user_id` references `user`
-   * `restaurant_id` references `restaurant`
+   * `user_id` references `users`
+   * `restaurant_id` references `restaurants`
    *  indexed on `user_id`
    *  indexed on `restaurant_id`
 
@@ -79,4 +79,4 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-   * `restaurant_id` references `restaurant`
+   * `restaurant_id` references `restaurants`
