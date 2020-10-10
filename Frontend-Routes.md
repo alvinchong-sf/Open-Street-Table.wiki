@@ -1,18 +1,14 @@
 * `/`
    * `.`
-* `/login`
-   * `sessionForm`
-* `/signUp`
-   * `sessionForm`
 * `/restaurant`
    * `restaurantIndex`
       * `restaurantIndexItem`
 * `/restaurant/:id`
    * `restaurantShow`
-   * `favoriteComponent`
+   * `reviewForm`
 * `restaurant/:id/reviews`
    * `reviewIndex`
-   * `reviewForm`
+   * `reviewCreateForm`
 * `/reservation/create/new`
    * `reservationForm
 * `/search`
