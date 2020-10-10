@@ -16,10 +16,10 @@
    * `GET api/cities/:id/restaurants` - list all restaurants from a filter city
    * `GET api/restaurants/:id` - list 1 restaurant by the wildcard 
 ### `reviews`
-   * `GET api/restaurants/restaurant_id/reviews` - list all reviews from the restaurant 
-   * `POST api/restaurants/restaurant_id/reviews` - create new review 
-   * `DELETE api/restaurants/restaurant_id/reviews` - delete review 
+   * `POST api/reviews` - create new review 
+   * `PATCH api/reviews/:id` - edit review 
+   * `DELETE api/reviews/:id` - delete review 
 ### `reservations`
-   * `POST api/restaurants/:id/reservation` - make new reservation
-   * `PATCH api/restaurants/:id/reservations/:id ` - edit reservation
-   * `DELETE api/restaurants/:id/reservations/:id` - cancel reservation
+   * `POST api/reservation` - make new reservation
+   * `PATCH api/reservations/:id ` - edit reservation
+   * `DELETE api/reservations/:id` - cancel reservation
