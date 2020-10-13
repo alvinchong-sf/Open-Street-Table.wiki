@@ -78,12 +78,12 @@
     cities: {
       1: {
         id: 1,
-        cityName: "bluebirds like blueberries",
+        cityName: "San Francisco",
         restaurantId: 11,
       },
       2: {
         id: 2,
-        cityName: "bluebirds also like blue potatoes",
+        cityName: "New York",
         restaurantId: 25,
       },
     },
